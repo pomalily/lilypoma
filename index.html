@@ -1,9 +1,156 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <title>Lily Poma Portfolio</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lily Poma | Graphic Designer</title>
+  <meta name="description" content="Lily Poma is a Redlands based graphic designer with an emphasis on motion design.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&family=Sora:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1>Welcome to my portfolio!</h1>
+
+  <header class="nav" id="nav">
+    <a href="#top" class="nav__logo">Lily Poma</a>
+    <nav class="nav__links" aria-label="Main">
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero__shapes" aria-hidden="true">
+        <span class="shape shape--circle"></span>
+        <span class="shape shape--ring"></span>
+        <span class="shape shape--square"></span>
+      </div>
+      <div class="hero__content">
+        <p class="eyebrow">Graphic Designer &middot; Motion Design</p>
+        <h1 class="hero__title">
+          <span class="line"><span>Lily</span></span>
+          <span class="line"><span>Poma</span></span>
+        </h1>
+        <p class="hero__sub">Designing intentional, minimal work that comes to life through movement and interaction.</p>
+        <a href="#work" class="btn">View work <span aria-hidden="true">&darr;</span></a>
+      </div>
+    </section>
+
+    <!-- WORK -->
+    <section class="section" id="work">
+      <div class="section__head reveal">
+        <p class="eyebrow">Selected Work</p>
+        <h2>Projects</h2>
+      </div>
+
+      <div class="projects">
+
+        <!--
+          HOW TO ADD IMAGES LATER:
+          1. Put your image in the "images" folder (create it if needed).
+          2. Replace the <div class="media__placeholder">...</div> inside a project
+             with:  <img src="images/your-file.jpg" alt="Describe the image">
+        -->
+
+        <article class="project reveal">
+          <div class="media">
+            <div class="media__placeholder"><span>Project visuals coming soon</span></div>
+          </div>
+          <div class="project__info">
+            <span class="project__num">01</span>
+            <h3>Luma Air</h3>
+            <p class="project__tags">Airline Branding</p>
+            <p>This airline branding project was developed as part of a class assignment, exploring how visual identity can shape the experience and personality of an airline. From the logo and typography to the color palette and supporting brand elements, every detail was thoughtfully designed to create a cohesive and recognizable identity. The goal was to build a brand that captures the excitement of travel while communicating a strong sense of personality, trust, and adventure.</p>
+          </div>
+        </article>
+
+        <article class="project project--flip reveal">
+          <div class="media">
+            <div class="media__placeholder"><span>Project visuals coming soon</span></div>
+          </div>
+          <div class="project__info">
+            <span class="project__num">02</span>
+            <h3>Oak Coffee</h3>
+            <p class="project__tags">Beverage Branding &middot; Packaging</p>
+            <p>This beverage branding project explores the connection between visual identity and product experience. Through thoughtful design choices, including logo development, typography, color, and packaging, the goal was to create a distinctive brand that captures the personality of the product and stands out on the shelf. Every element works together to create a cohesive identity that connects with its intended audience.</p>
+          </div>
+        </article>
+
+        <article class="project reveal">
+          <div class="media">
+            <div class="media__placeholder"><span>Project visuals coming soon</span></div>
+          </div>
+          <div class="project__info">
+            <span class="project__num">03</span>
+            <h3>Free People</h3>
+            <p class="project__tags">Fashion Branding &middot; Editorial Catalog</p>
+            <p>This clothing branding project explores the development of a cohesive fashion identity through a thoughtfully designed brand catalog. Combining typography, imagery, layout, and visual storytelling, the catalog showcases the brand&rsquo;s personality while highlighting its products and overall aesthetic. The goal was to create a polished editorial experience that reflects the brand and its place within the fashion industry.</p>
+          </div>
+        </article>
+
+        <article class="project project--flip reveal">
+          <div class="media">
+            <div class="media__placeholder"><span>Project visuals coming soon</span></div>
+          </div>
+          <div class="project__info">
+            <span class="project__num">04</span>
+            <h3>Mireia</h3>
+            <p class="project__tags">Typeface Design</p>
+            <p>This typography project challenged me to create an original typeface from concept to completion. Through experimentation with letterforms, shapes, spacing, and structure, I developed a unique set of characters that work together to create a cohesive and distinctive font. The project explores the creative process behind type design, highlighting how individual letters can come together to form a recognizable visual identity.</p>
+          </div>
+        </article>
+
+        <article class="project reveal">
+          <div class="media">
+            <div class="media__placeholder"><span>Project visuals coming soon</span></div>
+          </div>
+          <div class="project__info">
+            <span class="project__num">05</span>
+            <h3>Type Deck</h3>
+            <p class="project__tags">Typography &middot; Card Deck</p>
+            <p>This project takes a creative approach to exploring typography through a thoughtfully designed deck of cards. Each card highlights different typographic elements, styles, or concepts, turning the study of type into an interactive visual experience. Through consistent layouts, carefully selected typography, and cohesive design elements, the deck of cards showcases the versatility and personality of type.</p>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section section--tint" id="about">
+      <div class="about">
+        <div class="about__head reveal">
+          <p class="eyebrow eyebrow--light">About</p>
+          <h2>Minimalism meets experimentation.</h2>
+        </div>
+        <div class="about__body reveal">
+          <p>Lily is a Redlands based designer with an emphasis on motion design. With a passion for digital creativity, she approaches design through a balance of minimalism and experimentation, exploring how visual elements can communicate ideas and create meaningful experiences.</p>
+          <p>Beginning her academic journey in computer science, she developed an interest in the intersection of technology, user interface, and creative expression. Now studying graphic design with a concentration in motion design, she brings a thoughtful, technical, and adaptable approach to her work.</p>
+          <p>Through problem-solving and visual exploration, Lily strives to create intentional designs that not only capture attention but also bring ideas to life through movement and interaction.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact" id="contact">
+      <div class="reveal">
+        <p class="eyebrow">Contact</p>
+        <h2>Let&rsquo;s work together.</h2>
+        <a class="contact__email" href="mailto:pomalily58@gmail.com">pomalily58@gmail.com</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>&copy; <span id="year">2026</span> Lily Poma</p>
+    <p>Redlands, California</p>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>

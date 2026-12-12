@@ -4,34 +4,26 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Lily Poma | Graphic Designer</title>
-  <meta name="description" content="Lily Poma is a Redlands based graphic designer with an emphasis on motion design.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&family=Sora:wght@300;400;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+  <meta name="description" content="Lily Poma is a Redlands based multidisciplinary designer with an emphasis on motion design: branding, typography, editorial, packaging, sports graphics and more.">
+  <meta property="og:title" content="Lily Poma | Multidisciplinary Designer">
+  <meta property="og:description" content="Branding, typography, editorial, packaging and motion design by Lily Poma.">
+  <meta property="og:image" content="assets/logo.jpg">
+  <link rel="icon" href="assets/logo.jpg">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css"> 
 </head>
-<body>
+<body data-page="home">
 
-  <header class="nav" id="nav">
-    <a href="#top" class="nav__logo">Lily Poma</a>
-    <nav class="nav__links" aria-label="Main">
-      <a href="#work">Work</a>
-      <a href="#about">About</a>
-      <a href="#contact">Contact</a>
-    </nav>
-  </header>
+  <div id="site-header"></div>
 
-  <main id="top">
+  <main id="main">
 
     <!-- HERO -->
     <section class="hero">
-      <div class="hero__shapes" aria-hidden="true">
-        <span class="shape shape--circle"></span>
-        <span class="shape shape--ring"></span>
-        <span class="shape shape--square"></span>
-      </div>
+      <div class="hero__art"><img src="assets/projects/personal-brand/submark.webp" alt="Lily Poma’s personal script submark" width="1275" height="1275"></div>
       <div class="hero__content">
-        <p class="eyebrow">Graphic Designer &middot; Motion Design</p>
+        <p class="eyebrow">Multidisciplinary Designer &middot; Motion Design</p>
         <h1 class="hero__title">
           <span class="line"><span>Lily</span></span>
           <span class="line"><span>Poma</span></span>
@@ -41,88 +33,42 @@
       </div>
     </section>
 
-    <!-- WORK -->
+    <!-- SELECTED WORK (filled by js/home.js from data/projects.js) -->
     <section class="section" id="work">
-      <div class="section__head reveal">
-        <p class="eyebrow">Selected Work</p>
-        <h2>Projects</h2>
+      <div class="container">
+        <div class="section__head section__head--row reveal">
+          <div>
+            <p class="eyebrow">Selected Work</p>
+            <h2>Projects</h2>
+          </div>
+          <a class="textlink" href="work.html" id="all-work-link">View all work <span aria-hidden="true">&rarr;</span></a>
+        </div>
+        <div class="grid grid--featured" id="featured-grid"></div>
+        <noscript><p>Please enable JavaScript to view the project grid, or visit the <a href="work.html">work page</a>.</p></noscript>
       </div>
+    </section>
 
-      <div class="projects">
+    <!-- COLLECTIONS (filled by js/home.js; hides itself if there are none) -->
+    <section class="section section--soft" id="collections">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow">Collections</p>
+          <h2>Ideas that connect the work.</h2>
+        </div>
+        <div class="collections" id="collections-grid"></div>
+      </div>
+    </section>
 
-        <!--
-          HOW TO ADD IMAGES LATER:
-          1. Put your image in the "images" folder (create it if needed).
-          2. Replace the <div class="media__placeholder">...</div> inside a project
-             with:  <img src="images/your-file.jpg" alt="Describe the image">
-        -->
-
-        <article class="project reveal">
-          <div class="media">
-            <div class="media__placeholder"><span>Project visuals coming soon</span></div>
-          </div>
-          <div class="project__info">
-            <span class="project__num">01</span>
-            <h3>Luma Air</h3>
-            <p class="project__tags">Airline Branding</p>
-            <p>This airline branding project was developed as part of a class assignment, exploring how visual identity can shape the experience and personality of an airline. From the logo and typography to the color palette and supporting brand elements, every detail was thoughtfully designed to create a cohesive and recognizable identity. The goal was to build a brand that captures the excitement of travel while communicating a strong sense of personality, trust, and adventure.</p>
-          </div>
-        </article>
-
-        <article class="project project--flip reveal">
-          <div class="media">
-            <div class="media__placeholder"><span>Project visuals coming soon</span></div>
-          </div>
-          <div class="project__info">
-            <span class="project__num">02</span>
-            <h3>Oak Coffee</h3>
-            <p class="project__tags">Beverage Branding &middot; Packaging</p>
-            <p>This beverage branding project explores the connection between visual identity and product experience. Through thoughtful design choices, including logo development, typography, color, and packaging, the goal was to create a distinctive brand that captures the personality of the product and stands out on the shelf. Every element works together to create a cohesive identity that connects with its intended audience.</p>
-          </div>
-        </article>
-
-        <article class="project reveal">
-          <div class="media">
-            <div class="media__placeholder"><span>Project visuals coming soon</span></div>
-          </div>
-          <div class="project__info">
-            <span class="project__num">03</span>
-            <h3>Free People</h3>
-            <p class="project__tags">Fashion Branding &middot; Editorial Catalog</p>
-            <p>This clothing branding project explores the development of a cohesive fashion identity through a thoughtfully designed brand catalog. Combining typography, imagery, layout, and visual storytelling, the catalog showcases the brand&rsquo;s personality while highlighting its products and overall aesthetic. The goal was to create a polished editorial experience that reflects the brand and its place within the fashion industry.</p>
-          </div>
-        </article>
-
-        <article class="project project--flip reveal">
-          <div class="media">
-            <div class="media__placeholder"><span>Project visuals coming soon</span></div>
-          </div>
-          <div class="project__info">
-            <span class="project__num">04</span>
-            <h3>Mireia</h3>
-            <p class="project__tags">Typeface Design</p>
-            <p>This typography project challenged me to create an original typeface from concept to completion. Through experimentation with letterforms, shapes, spacing, and structure, I developed a unique set of characters that work together to create a cohesive and distinctive font. The project explores the creative process behind type design, highlighting how individual letters can come together to form a recognizable visual identity.</p>
-          </div>
-        </article>
-
-        <article class="project reveal">
-          <div class="media">
-            <div class="media__placeholder"><span>Project visuals coming soon</span></div>
-          </div>
-          <div class="project__info">
-            <span class="project__num">05</span>
-            <h3>Type Deck</h3>
-            <p class="project__tags">Typography &middot; Card Deck</p>
-            <p>This project takes a creative approach to exploring typography through a thoughtfully designed deck of cards. Each card highlights different typographic elements, styles, or concepts, turning the study of type into an interactive visual experience. Through consistent layouts, carefully selected typography, and cohesive design elements, the deck of cards showcases the versatility and personality of type.</p>
-          </div>
-        </article>
-
+    <section class="section" id="upcoming">
+      <div class="container">
+        <div class="section__head"><p class="eyebrow">In the works</p><h2>Motion projects</h2><p class="page-intro">More work from the athletics visual system, coming soon.</p></div>
+        <div class="grid grid--upcoming" id="upcoming-grid"></div>
       </div>
     </section>
 
     <!-- ABOUT -->
     <section class="section section--tint" id="about">
-      <div class="about">
+      <div class="container about">
         <div class="about__head reveal">
           <p class="eyebrow eyebrow--light">About</p>
           <h2>Minimalism meets experimentation.</h2>
@@ -137,7 +83,7 @@
 
     <!-- CONTACT -->
     <section class="section contact" id="contact">
-      <div class="reveal">
+      <div class="container reveal">
         <p class="eyebrow">Contact</p>
         <h2>Let&rsquo;s work together.</h2>
         <a class="contact__email" href="mailto:pomalily58@gmail.com">pomalily58@gmail.com</a>
@@ -146,11 +92,12 @@
 
   </main>
 
-  <footer class="footer">
-    <p>&copy; <span id="year">2026</span> Lily Poma</p>
-    <p>Redlands, California</p>
-  </footer>
+  <div id="site-footer"></div>
 
-  <script src="script.js"></script>
+  <script src="data/site.js"></script>
+  <script src="data/projects.js"></script>
+  <script src="js/utils.js"></script>
+  <script src="js/layout.js"></script>
+  <script src="js/home.js"></script>
 </body>
-</html>
+</html> 

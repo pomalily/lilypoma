@@ -1,4 +1,6 @@
-// Footer year
+//old design attempt 
+
+/* // Footer year
 document.getElementById("year").textContent = new Date().getFullYear();
 
 // Nav underline once the page scrolls
@@ -24,4 +26,4 @@ if ("IntersectionObserver" in window) {
   items.forEach((el) => observer.observe(el));
 } else {
   items.forEach((el) => el.classList.add("visible"));
-}
+} */

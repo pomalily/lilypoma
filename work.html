@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Work | Lily Poma</title>
+  <meta name="description" content="The full archive of Lily Poma's graphic, branding, typography and motion design work.">
+  <link rel="icon" href="assets/logo.jpg">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body data-page="work">
+
+  <div id="site-header"></div> 
+
+  <main id="main">
+    <section class="section page-top">
+      <div class="container">
+        <p class="eyebrow">Archive</p>
+        <h1 class="page-title">Work</h1>
+        <p class="page-intro" id="work-intro"></p>
+
+        <div class="filters">
+          <div class="filters__group">
+            <span class="filters__label" id="lbl-discipline">Discipline</span>
+            <div class="chips" id="filter-disciplines" role="group" aria-labelledby="lbl-discipline"></div>
+          </div>
+          <div class="filters__group" id="filter-collections-wrap">
+            <span class="filters__label" id="lbl-collection">Collection</span>
+            <div class="chips" id="filter-collections" role="group" aria-labelledby="lbl-collection"></div>
+          </div>
+          <div class="filters__bar">
+            <p class="filters__status" id="work-status" aria-live="polite"></p>
+            <span id="active-tag"></span>
+            <label class="sort">
+              <span>Sort</span>
+              <select id="sort">
+                <option value="order">Project order</option>
+                <option value="reverse">Reverse order</option>
+                <option value="az">A &ndash; Z</option>
+              </select>
+            </label>
+          </div>
+        </div>
+
+        <div class="grid grid--work" id="work-grid"></div>
+
+        <div class="empty" id="work-empty" hidden>
+          <p>No projects match those filters.</p>
+          <button type="button" class="btn" id="reset-filters">Show everything</button>
+        </div>
+        <noscript><p>Please enable JavaScript to browse the archive.</p></noscript>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="data/site.js"></script>
+  <script src="data/projects.js"></script>
+  <script src="js/utils.js"></script>
+  <script src="js/layout.js"></script>
+  <script src="js/work.js"></script>
+</body>
+</html>

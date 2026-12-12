@@ -5,10 +5,8 @@
 
 window.SITE = {
   name: "Lily Poma",
-  email: "pomalily58@gmail.com",
-  phone: "+1 (909) 684-5034", 
-  instagram: "@lilypomadesign", 
-  linkedin: "www.linkedin.com/in/poma-lily", 
+  email: "pomalily58@gmail.com", 
+  instagram: "@lilypomadesign",  
   location: "Redlands, California",
 
   /* Main navigation. The logo in the corner is the "Home" link. */
@@ -19,7 +17,8 @@ window.SITE = {
   ],
 
   social: [
-    { label: "Instagram", href: "https://www.instagram.com/lilypomadesign/?hl=en" }
+    { label: "Instagram", href: "https://www.instagram.com/lilypomadesign/?hl=en" } ,
+    { label: "LinkedIn", href: "www.linkedin.com/in/poma-lily"} 
   ],
 
   /* DISCIPLINES — the "what kind of work is it" filters.

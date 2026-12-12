@@ -6,18 +6,21 @@
 window.SITE = {
   name: "Lily Poma",
   email: "pomalily58@gmail.com",
+  phone: "+1 (909) 684-5034", 
+  instagram: "@lilypomadesign", 
+  linkedin: "www.linkedin.com/in/poma-lily", 
   location: "Redlands, California",
 
   /* Main navigation. The logo in the corner is the "Home" link. */
-  nav: [
+  nav: [ 
     { label: "Work",    href: "work.html", page: "work" },
     { label: "About",   href: "index.html#about" },
     { label: "Contact", href: "index.html#contact" }
   ],
 
-  /* Optional social links shown in the footer. Leave empty [] to hide.
-     Example: { label: "Instagram", href: "https://instagram.com/yourhandle" } */
-  social: [],
+  social: [
+    { label: "Instagram", href: "https://www.instagram.com/lilypomadesign/?hl=en" }
+  ],
 
   /* DISCIPLINES — the "what kind of work is it" filters.
      A project can have several. Only disciplines that at least one project

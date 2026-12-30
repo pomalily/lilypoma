@@ -1,0 +1,56 @@
+/* =====================================================================
+   DESIGN TOKENS: change colours, fonts, type sizes and grid here.
+   ===================================================================== */
+
+/* ---- FONTS -------------------------------------------------------
+   Body: Avenir Next if installed (macOS/iOS), then "Body Fallback"
+   (Nunito Sans). To ship Avenir Next to every visitor, add your
+   licensed web font file to assets/fonts and point the first
+   @font-face at it. Display: change the second file and family. */
+@font-face {
+  font-family: "Body Fallback";
+  src: url("../assets/fonts/body-fallback.woff2") format("woff2");
+  font-weight: 200 1000; font-display: swap;
+}
+@font-face {
+  font-family: "Display";
+  src: url("../assets/fonts/display.woff2") format("woff2");
+  font-weight: 200 800; font-stretch: 75% 100%; font-display: swap;
+}
+
+:root {
+  --font-body: "Avenir Next", "AvenirNext-Regular", "Body Fallback", Avenir, "Segoe UI", sans-serif;
+  --font-display: "Display", "Avenir Next Condensed", "Arial Narrow", sans-serif;
+
+  /* ---- COLOUR ---- Project colours ("mat") are set in js/projects.js */
+  --paper: #ecece8;
+  --ink: #121211;
+  --muted: #5c5c57;
+  --line: rgba(18, 18, 17, 0.16);
+  --plate: #050505;
+  --mat-hero: #c6c6bf;
+  --mat-hero-2: #a9bfd2;
+
+  /* Contact form panel and the text beside it */
+  --form-bg: #3d3920;
+  --form-text: #ffffff;
+  --contact-text: #475f74;
+
+  /* ---- TYPE SCALE (fluid: minimum, preferred, maximum) ---- */
+  --t-small: 0.8125rem;
+  --t-body: clamp(1rem, 0.95rem + 0.2vw, 1.125rem);
+  --t-lead: clamp(1.2rem, 1rem + 0.8vw, 1.75rem);
+  --t-title: clamp(1.6rem, 1.1rem + 1.8vw, 3rem);
+  --t-head: clamp(3rem, 1rem + 8vw, 9rem);
+  --t-hero: clamp(3.4rem, 15.2vw, 19rem);
+
+  /* ---- GRID ---- */
+  --columns: 12;
+  --gutter: clamp(0.75rem, 1.6vw, 1.5rem);
+  --margin: clamp(1rem, 3.5vw, 3.5rem);
+  --space: clamp(5rem, 11vw, 11rem);   /* between sections */
+  --mat-pad: clamp(0.6rem, 2.2vw, 2rem); /* colour border around images */
+}
+
+@media (max-width: 1000px) { :root { --columns: 6; } }
+@media (max-width: 620px)  { :root { --columns: 4; } }

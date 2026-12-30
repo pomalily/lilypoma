@@ -1,118 +1,34 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Lily Poma | Graphic Designer</title>
-  <meta name="description" content="Lily Poma is a Redlands based multidisciplinary designer with an emphasis on motion design: branding, typography, editorial, packaging, sports graphics and more.">
-  <meta property="og:title" content="Lily Poma | Multidisciplinary Designer">
-  <meta property="og:description" content="Branding, typography, editorial, packaging and motion design by Lily Poma.">
-  <meta property="og:image" content="01. Assets/brand/PrimaryLogo.jpg">
-  <link rel="icon" href="01. Assets/brand/Symbol.jpg">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lily Poma — Graphic Designer</title>
+  <meta name="description" content="Graphic design portfolio: branding, typography, editorial and motion."> 
+  <link rel="icon" href="assets/images/brand/Submark.svg">
+  <link rel="stylesheet" href="assets/vendor/lenis.css">
+  <link rel="stylesheet" href="css/tokens.css">
   <link rel="stylesheet" href="css/base.css">
-  <link rel="stylesheet" href="css/components.css">
-  <link rel="stylesheet" href="css/pages.css"> 
+  <link rel="stylesheet" href="css/home.css">
+  <link rel="stylesheet" href="css/theme.css"> 
 </head>
 <body data-page="home">
+  <header id="header"></header>
+  <main id="main"><noscript><p style="padding:8rem 2rem">This portfolio needs JavaScript to show its projects.</p></noscript></main>
+  <footer id="footer"></footer>
 
-  <div id="site-header"></div>
-
-  <main id="main">
-
-    <!-- HERO -->
-    <section class="hero">
-      <div class="hero__art"><img src="01. Assets/brand/PrimaryLogo.jpg" alt="Lily Poma’s personal script submark" width="1275" height="1275"></div>
-      <div class="hero__content">
-        <p class="eyebrow">Multidisciplinary Designer &middot; Motion Design</p>
-        <h1 class="hero__title">
-          <span class="line"><span>Lily</span></span>
-          <span class="line"><span>Poma</span></span>
-        </h1>
-        <p class="hero__sub">Designing intentional, minimal work that comes to life through movement and interaction.</p>
-        <a href="#work" class="btn">View work <span aria-hidden="true">&darr;</span></a>
-      </div>
-    </section>
-
-    <!-- SELECTED WORK (filled by js/home.js from data/projects.js) -->
-    <section class="section" id="work">
-      <div class="container">
-        <div class="section__head section__head--row reveal">
-          <div>
-            <p class="eyebrow">Selected Work</p>
-            <h2>Projects</h2>
-          </div>
-          <a class="textlink" href="work.html" id="all-work-link">View all work <span aria-hidden="true">&rarr;</span></a>
-        </div>
-        <div class="grid grid--featured" id="featured-grid"></div>
-        <noscript><p>Please enable JavaScript to view the project grid, or visit the <a href="work.html">work page</a>.</p></noscript>
-      </div>
-    </section>
-
-    <!-- COLLECTIONS (filled by js/home.js; hides itself if there are none) -->
-    <section class="section section--soft" id="collections">
-      <div class="container">
-        <div class="section__head reveal">
-          <p class="eyebrow">Collections</p>
-          <h2>Ideas that connect the work.</h2>
-        </div>
-        <div class="collections" id="collections-grid"></div>
-      </div>
-    </section>
-
-    <section class="section" id="upcoming">
-      <div class="container">
-        <div class="section__head"><p class="eyebrow">In the works</p><h2>Motion projects</h2><p class="page-intro">More work from the athletics visual system, coming soon.</p></div>
-        <div class="grid grid--upcoming" id="upcoming-grid"></div>
-      </div>
-    </section>
-
-    <!-- ABOUT -->
-    <section class="section section--tint" id="about">
-      <div class="container about">
-        <!-- <div class="about__head reveal">
-          <p class="eyebrow eyebrow--light">About</p>
-          <h2>Minimalism meets experimentation.</h2>
-        </div> -->
-        <div class="about__head reveal">
-          <img src="01. Assets/brand/professional photo.jpg"  alt="Lily Poma, Graphic Designer" class="about__photo" >
-        </div>
-        <div class="about__body reveal">
-          <p>Lily is a Redlands based designer with an emphasis on motion design. With a passion for digital creativity, she approaches design through a balance of minimalism and experimentation, exploring how visual elements can communicate ideas and create meaningful experiences.</p>
-          <p>Beginning her academic journey in computer science, she developed an interest in the intersection of technology, user interface, and creative expression. Now studying graphic design with a concentration in motion design, she brings a thoughtful, technical, and adaptable approach to her work.</p>
-          <p>Through problem-solving and visual exploration, Lily strives to create intentional designs that not only capture attention but also bring ideas to life through movement and interaction.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- CONTACT -->
-    <section class="section contact" id="contact">
-      <div class="container reveal">
-        <p class="eyebrow">Contact</p>
-        <h2>Let&rsquo;s work together.</h2>
-          <a class="contact__email" href="mailto:pomalily58@gmail.com">
-          pomalily58@gmail.com
-          </a>
-        <p class="contact__phone">
-          <a href="tel:+1XXXXXXXXXX">+1(909)684-5034</a>
-        </p>
-        <p class="contact__instagram">
-          <a href="https://www.instagram.com/YOURUSERNAME/"
-            target="_blank"
-            rel="noopener noreferrer">
-            Instagram: @pomalilydesign
-          </a>
-        </p>
-      </div>
-    </section>
-
-  </main>
-
-  <div id="site-footer"></div>
-
-  <script src="data/site.js"></script>
-  <script src="data/projects.js"></script>
-  <script src="js/utils.js"></script>
-  <script src="js/layout.js"></script>
+  <!-- Libraries (stored locally, so the site works offline) -->
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/vendor/ScrollTrigger.min.js"></script>
+  <script src="assets/vendor/SplitText.min.js"></script>
+  <script src="assets/vendor/lenis.min.js"></script>
+  <!-- Your content -->
+  <script src="js/content.js"></script>
+  <script src="js/projects.js"></script>
+  <!-- Site code. motion.js must stay last. -->
+  <script src="js/core.js"></script>
   <script src="js/home.js"></script>
+  <script src="js/contact.js"></script>
+  <script src="js/motion.js"></script>
 </body>
-</html> 
+</html>

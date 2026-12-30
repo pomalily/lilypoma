@@ -1,0 +1,102 @@
+/* =====================================================================
+   THEME: your colours and fonts. Loaded LAST in index.html and
+   project.html, so it overrides the other stylesheets without editing them.
+   Delete the <link> to go back to the previous look.
+   Primary text:   Avenir Next    (paragraphs, inputs)
+   Secondary text: Caviar Dreams  (headlines, navigation, labels)
+   ===================================================================== */
+
+/* Put the two downloaded files in assets/fonts with exactly these names */
+@font-face {
+  font-family: "Caviar";
+  src: url("../assets/fonts/CaviarDreams.ttf") format("truetype"), local("Caviar Dreams"), local("CaviarDreams");
+  font-weight: 100 500; font-display: swap;
+}
+@font-face {
+  font-family: "Caviar";
+  src: url("../assets/fonts/CaviarDreams_Bold.ttf") format("truetype"), local("Caviar Dreams Bold"), local("CaviarDreams-Bold");
+  font-weight: 501 900; font-display: swap;
+}
+
+:root {
+  --brand: rgb(64, 116, 117);
+  --paper: #ffffff;
+  --ink: #000000;
+  --tint: color-mix(in srgb, var(--brand) 22%, white); /* lighter primary, for image borders */
+  --muted: #444444;
+  --line: color-mix(in srgb, var(--brand) 35%, transparent);
+  --form-bg: var(--brand);
+  --form-text: #ffffff;
+  --contact-text: #000000;
+
+  --font-display: "Caviar", var(--font-body);
+
+  --t-head: clamp(2.6rem, 1rem + 5vw, 6rem);
+  --t-title: clamp(1.45rem, 1.1rem + 1.1vw, 2.3rem);
+  --space: clamp(4rem, 8vw, 8rem);
+}
+
+/* ---- Where Caviar Dreams is used ---- */
+h1, h2, h3, .bar__name, .bar__role, .bar__links, .bar__toggle, .hero__status, .card__no, .card__cat,
+.intro__back, .intro__cat, .intro__facts dt, .pager__dir, .pager__all, .form legend, .field > span,
+.form__send, .cursor, .tags, .foot {
+  font-family: var(--font-display);
+}
+
+/* Caviar is wide and has two weights: normal width, no tight tracking */
+h1, h2, h3, .hero__title, .marquee span, .card__title, .menu li, .pager__title, .pager__band b,
+.about__statement, .intro__title, .g-type__word { font-stretch: normal; letter-spacing: 0; font-weight: 700; }
+h2 { line-height: 1.08; color: var(--brand); }
+h3 { color: var(--brand); }
+p { text-wrap: pretty; }
+
+/* ---- Hero ---- */
+.hero__title { font-size: clamp(2.6rem, 9.6vw, 12rem); line-height: 1.08; }
+.hero__line--2 { text-align: left; color: var(--brand); }
+/* headline letters change colour on hover instead of changing weight */
+.hero__title div, .g-type__word div { font-weight: 700 !important; transition: color 0.25s; }
+.hero__line--1 div:hover { color: var(--brand); }
+.hero__line--2 div:hover { color: var(--ink); }
+.hero__intro { font-size: clamp(1.1rem, 0.9rem + 0.5vw, 1.4rem); line-height: 1.6; max-width: 40em; }
+.hero__status i { background: var(--brand); }
+
+/* ---- Band, cards, text ---- */
+.marquee { background: var(--brand); color: #fff; border: 0; }
+.marquee span::after { background: #fff; border-radius: 50%; }
+.plate, .pager__link { --mat: var(--tint) !important; } /* one colour for all projects */
+body { --project: var(--tint) !important; }
+.curtain { background: var(--brand) !important; }
+.card__title { line-height: 1.15; }
+.card a:hover .card__title, .roll:hover { color: var(--brand); }
+.about__statement { font-size: clamp(1.6rem, 1rem + 2.4vw, 3.25rem); line-height: 1.3; font-weight: 400; }
+.about__detail > p { font-size: clamp(1.05rem, 0.95rem + 0.3vw, 1.25rem); line-height: 1.7; max-width: 62ch; }
+
+/* ---- Black motion section keeps white headings ---- */
+.section--screens h2, .section--screens h3 { color: #fff; }
+.section--screens .section__head p, .section--screens .card__sum { color: #ffffffb3; }
+.section--screens a:hover .card__title { color: #fff; }
+.section--screens .plate { --mat: var(--brand) !important; }
+.section--screens .plate__label { color: #fff; }
+
+/* ---- Contact ---- */
+.contact__title { font-size: clamp(2.6rem, 5.4vw, 5.75rem); line-height: 1.1; }
+.contact__intro p { font-size: clamp(1.05rem, 0.95rem + 0.3vw, 1.25rem); line-height: 1.65; }
+.contact__mail { color: var(--brand); }
+.contact__links a:hover { background: var(--brand); color: #fff; }
+.form__send { background: #fff; color: var(--brand); }
+.field input:user-invalid, .field textarea:user-invalid { border: 2px dashed #fff; }
+
+/* ---- Menu, project pages ---- */
+.menu { background: var(--brand); }
+.menu li { font-size: clamp(2.4rem, 12vw, 5rem); line-height: 1.4; }
+.cursor { background: var(--brand); color: #fff; }
+.intro__title { font-size: clamp(2.4rem, 1rem + 6.5vw, 8rem); line-height: 1.1; }
+.info h2 { font-size: clamp(2.2rem, 4.5vw, 4.5rem); }
+.info__process li { border-color: var(--brand); }
+.g-reel__bar i { background: var(--brand); }
+::selection { background: var(--brand); color: #fff; }
+
+@media (max-width: 620px) {
+  .hero__title { font-size: 13.5vw; }
+}
+.bar__role, .hero__status, .card__cat { font-weight: 700; } /* the light weight is faint at small sizes */ 

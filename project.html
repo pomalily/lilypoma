@@ -1,32 +1,33 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Project | Lily Poma</title>
-  <meta name="description" content="A project by Lily Poma.">
-  <link rel="icon" href="assets/logo.jpg">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Project</title>
+  <meta name="description" content="Graphic design portfolio: branding, typography, editorial and motion.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8'><rect width='8' height='8' fill='%23111'/></svg>">
+  <link rel="stylesheet" href="assets/vendor/lenis.css">
+  <link rel="stylesheet" href="css/tokens.css">
   <link rel="stylesheet" href="css/base.css">
-  <link rel="stylesheet" href="css/components.css">
-  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/project.css">
+  <link rel="stylesheet" href="css/theme.css"> 
 </head>
 <body data-page="project">
+  <header id="header"></header>
+  <main id="main"><noscript><p style="padding:8rem 2rem">This portfolio needs JavaScript to show its projects.</p></noscript></main>
+  <footer id="footer"></footer>
 
-  <div id="site-header"></div>
-
-  <!-- ONE template for EVERY project: js/project.js fills this from data/projects.js -->
-  <main id="main">
-    <div id="project-root">
-      <noscript><p class="container">Please enable JavaScript to view this project.</p></noscript>
-    </div>
-  </main>
-
-  <div id="site-footer"></div>
-
-  <script src="data/site.js"></script>
-  <script src="data/projects.js"></script>
-  <script src="js/utils.js"></script>
-  <script src="js/layout.js"></script>
+  <!-- Libraries (stored locally, so the site works offline) -->
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/vendor/ScrollTrigger.min.js"></script>
+  <script src="assets/vendor/SplitText.min.js"></script>
+  <script src="assets/vendor/lenis.min.js"></script>
+  <!-- Your content -->
+  <script src="js/content.js"></script>
+  <script src="js/projects.js"></script>
+  <!-- Site code. motion.js must stay last. -->
+  <script src="js/core.js"></script>
   <script src="js/project.js"></script>
+  <script src="js/motion.js"></script>
 </body>
 </html> 
